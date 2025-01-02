@@ -1,77 +1,88 @@
-  export default function Home () {
-  return (
-    <div className="bg-[#252B42] w-[fit] h-[1132px] top-[-590px] left-[-720px] items-center flex flex-col">
-      <nav className="w-full h-[91px] flex items-center ml-[59px]">
-        <div className="container w-full max-w-[1322px] flex justify-between items-center px-4 ml-8">
-          {/* Brand Name */}
-        <div className="w-auto flex items-center">
-          <h3 className="font-Montserrat font-bold text-[24px] text-[#ffffff] ml-64">BrandName</h3>
+import Image from "next/image";
+
+const Home = () => (
+  <div className="min-h-screen bg-gradient-to-br from-blue-100 to-green-100">
+    {/* Header Section */}
+    <div className="container mx-auto p-8 text-center">
+      <h1 className="text-5xl font-extrabold text-green-800 mb-6">
+        Welcome to My Nature Blog
+      </h1>
+      <p className="text-xl text-gray-700 max-w-2xl mx-auto">
+        Discover breathtaking landscapes, explore serene beaches, towering
+        mountains, and lush forests. Dive into the wonders of nature and stay
+        inspired.
+      </p>
+    </div>
+
+    {/* Highlighted Categories */}
+    <div className="container mx-auto p-4">
+      <h2 className="text-3xl font-bold text-gray-800 mb-6 text-center">
+        Explore the Beauty of Nature
+      </h2>
+
+      <div className="grid md:grid-cols-3 gap-6">
+        {/* Forest Section */}
+        <div className="bg-white shadow-md rounded-lg overflow-hidden">
+          <Image
+            src="/images/lush-green-forest.jpg"
+            alt="Forest"
+            width={200} height={52}
+            className="w-full  object-cover"
+          />
+          <div className="p-4">
+            <h3 className="text-xl font-bold text-green-700">Lush Forests</h3>
+            <p className="text-gray-600 mt-2">
+              Discover the calming and magical beauty of green forests, filled
+              with life and tranquility.
+            </p>
+          </div>
         </div>
 
-          {/* Nav Links Centered */}
-        <div className="flex gap-4 mr-[350px]">
-          <span className="text-[#ffffff] font-Montserrat text-[14px] p-2">Home</span>
-          <span className="text-[#ffffff] font-Montserrat text-[14px] p-2">Product</span>
-          <span className="text-[#ffffff] font-Montserrat text-[14px] p-2">Pricing</span>
-          <span className="text-[#ffffff] font-Montserrat text-[14px] p-2">Contact</span>
+        {/* Beach Section */}
+        <div className="bg-white shadow-md rounded-lg overflow-hidden">
+          <Image
+            src="/images/Serene-Beaches.jpg"
+            alt="Beach"
+            width={200} height={52}
+            className="w-full  object-cover"
+          />
+          <div className="p-4">
+            <h3 className="text-xl font-bold text-blue-700">Serene Beaches</h3>
+            <p className="text-gray-600 mt-2">
+              Feel the soft sand under your feet and listen to the gentle waves
+              of the ocean on pristine beaches.
+            </p>
+          </div>
         </div>
 
-          {/* Login & Join Us Buttons Aligned with Third Box */}
-        <div className="flex items-center space-x-8">
-          <span className="font-Montserrat text-[14px] text-[#ffffff] hover:text-[#cccccc]">Login</span>
-          <button className="bg-[#23A6F0] text-[#ffffff] text-[14px] rounded-l-md px-6 py-2 hover:bg-blue-400">JOIN US</button>
+        {/* Mountain Section */}
+        <div className="bg-white shadow-md rounded-lg overflow-hidden">
+          <Image
+            src="/images/Majestic-Mountains.jpg"
+            alt="Mountain"
+            width={200} height={52}
+            className="w-full  object-cover"
+          />
+          <div className="p-4">
+            <h3 className="text-xl font-bold text-gray-800">Majestic Mountains</h3>
+            <p className="text-gray-600 mt-2">
+              Explore towering peaks and immerse yourself in the majestic
+              beauty of rugged mountain landscapes.
+            </p>
+          </div>
         </div>
       </div>
-    </nav>
+    </div>
 
-
-      <div className="flex flex-col gap-[40px] mt-[104px]">
-        <div className="text-center">
-          <h5 className="font-Montserrat text-[16px] text-[#23A6F0] pb-8">Welcome</h5>
-          <h1 className="font-Montserrat text-[#FFFFFF] text-center text-[58px] font-bold">
-            Selling on the <br/> internet like a pro
-          </h1>
-          <h4 className="font-Montserrat text-center text-[#FFFFFF] text-[20px]">We know how large objects will act, but things on a 
-            <br/>small scale just do not act that way.
-          </h4>
-          <div className="flex space-x-4 justify-center items-center mt-[80px] mb-[80px]">
-            <button className="bg-[#23A6F0] text-[#ffffff] text-[14px] rounded px-6 py-2 hover:bg-blue-400">
-            Get Quote Now</button>
-            <button className="text-[#23A6F0] bg-[#252B42] text-[14px] rounded border-2 border-[#23A6f0] px-6 py-2 ">
-            Learn More</button>
-          </div>
-        </div>
-
-        <div className="flex flex-row gap-4">
-         {/* Card Portion 1 */}
-          <div className="flex flex-col w-[328px] h-[292px] bg-[#FFFFFF] shadow-xl p-6 ml-4">
-            <div className="w-[70px] h-[76px] bg-[#FFDCD1] rounded mb-4"></div>
-              <h5 className="font-Montserrat font-bold text-[#252B42] text-16 mb-4">Training Courses</h5>
-              <div className="h-[2px] w-[50px] bg-[#E74040] mb-4"></div>
-              <p className="font-Montserrat text-14 text-[#737373] text-justify">
-              The gradual accumulation of <br /> information about atomic and <br /> small-scale behaviour...</p>
-            </div>
-
-         {/* Card Portion 2 */}
-          <div className="flex flex-col w-[328px] h-[292px] bg-[#FFFFFF] shadow-xl p-6 ml-4">
-            <div className="w-[70px] h-[76px] bg-[#B9EAAB] rounded mb-4"></div>
-            <h5 className="font-Montserrat font-bold text-[#252B42] text-16 mb-4">2,769 Online Courses</h5>
-            <div className="h-[2px] w-[50px] bg-[#E74040] mb-4"></div>
-            <p className="font-Montserrat text-14 text-[#737373] text-justify">
-            The gradual accumulation of <br /> information about atomic and <br /> small-scale behaviour...</p>
-          </div>
-
-         {/* Card Portion 3 */}
-          <div className="flex flex-col w-[328px] h-[292px] bg-[#23A6F0] shadow-xl p-6 ml-4">
-            <div className="w-[70px] h-[76px] bg-[#FFFFFF] rounded mb-4"></div>
-              <h5 className="font-Montserrat font-bold text-[#FFFFFF] text-16 mb-4">Training Courses</h5>
-              <div className="h-[2px] w-[50px] bg-[#FFFFFF] mb-4"></div>
-              <p className="font-Montserrat text-14 text-[#FFFFFF] text-justify">
-              The gradual accumulation of <br /> information about atomic and <br /> small-scale behaviour...</p>
-          </div>
-        </div>
-
+    {/* Footer Section */}
+    <div className="bg-green-700 text-white py-4 mt-12">
+      <div className="container mx-auto text-center">
+        <p className="text-lg">
+          &copy; {new Date().getFullYear()} Nature Blog. All Rights Reserved.
+        </p>
+      </div>
     </div>
   </div>
-  )
-}
+);
+
+export default Home;
